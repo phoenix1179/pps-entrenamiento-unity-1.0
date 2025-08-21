@@ -1,0 +1,39 @@
+# Unity
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+UserSettings/
+
+# Visual Studio / VS Code
+.vs/
+.vscode/
+*.csproj
+*.sln
+*.user
+*.unityproj
+*.pidb
+*.booproj
+
+# Archivos temporales
+*.tmp
+*.bak
+*.swp
+*.old
+*.orig
+*.mdb
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de compilación
+*.apk
+*.aab
+*.exe
+*.app
+*.zip
+*.tar.gz
